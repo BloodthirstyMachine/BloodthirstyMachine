@@ -1,4 +1,4 @@
-my name is Debug / Harigittan / V1
+my name is Debug, but you can also call me V1
 
 very unstable. i struggle with disorders that severely impact my daily life and relationships.
 i dont like talking to many people on ponytown so theres a high chance i will not reply or talk to you unless i am in a good headspace
