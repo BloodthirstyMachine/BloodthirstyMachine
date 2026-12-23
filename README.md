@@ -6,3 +6,6 @@ i dont like talking to many people so theres a high chance i will not reply or t
 please do not ask for supporter. the answer will always be no unless you are a friend or if i offer first.
 
 yea ill fix this uplater maybe
+
+awesome oomf list!!
+@ritzevermore
