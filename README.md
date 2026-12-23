@@ -1,12 +1,13 @@
+<p align="center">
 my name is Debug, but you can also call me V1
-
+<p align="center">
 i kin a lot of characters so the name may change depending on my current hyperfixations :p 
-
+<p align="center">
 very unstable. i struggle with disorders that severely impact my daily life and relationships.
 i dont like talking to many people so theres a high chance i will not reply or talk to you unless i am in a good headspace. i temphide freely.
-
+<p align="center">
 please do not ask for supporter. the answer will always be no unless you are a friend or if i offer first.
-
+<p align="center">
 feel free to sign ata or put something in my strawpage :)
-
+<p align="center">
 yea ill fix this uplater maybe
