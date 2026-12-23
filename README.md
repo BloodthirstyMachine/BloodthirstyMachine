@@ -8,4 +8,4 @@ please do not ask for supporter. the answer will always be no unless you are a f
 yea ill fix this uplater maybe
 
 awesome oomf list!!
-@ritzevermore
+[ritz]((https://github.com/ritzevermore))
